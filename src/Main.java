@@ -21,5 +21,5 @@ ContaRestaurante conta1 = new ContaRestaurante(pessoa1, pedido1, pedido2, pedido
  System.out.printf("Taxa de Serviço: R$ %.2f\n", conta1.calcularTaxaServico());
  System.out.printf("Desconto: R$ %.2f\n", conta1.calcularDesconto());
  System.out.printf("Valor final: R$ %.2f\n", conta1.calcularValorFinal());
-
+ System.out.println("");
 }
